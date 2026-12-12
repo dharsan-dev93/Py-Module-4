@@ -1,18 +1,34 @@
 # Exception Handling in Python: Avoiding Index Errors
 
 ## 🎯 Aim
-To write a Python program that handles an **IndexError** when trying to access an element beyond the available range of a list.
+To handle an IndexError when trying to access an element outside the available range of a list.
 
 ## 🧠 Algorithm
-1. Define a list `list1` with some integer elements.
-2. Use a **try-except** block:
-   - In the `try` block, attempt to access an index that is out of range (e.g., `list1[5]`).
-   - In the `except` block, catch the error and print a custom message `"You're out of list range"`.
-3. Print the result based on whether the index access succeeds or fails.
+1. Define a list named list1.
+2. Use a try block to access an index outside the list range.
+3. Catch the IndexError using an except block.
+4. Display a custom message.
 
 ## 🧾 Program
-Add code here
+
+~~~python
+list1 = [10, 20, 30, 40, 50]
+
+try:
+    print("Element:", list1[5])
+except IndexError:
+    print("You're out of list range")
+~~~
+
+![Python program screenshot](images/handle_index_error_program.png)
 
 ## Output
 
+~~~text
+You're out of list range
+~~~
+
+![Program output screenshot](images/handle_index_error_output.png)
+
 ## Result
+The program successfully handles the IndexError and displays a custom message instead of stopping with an error.
