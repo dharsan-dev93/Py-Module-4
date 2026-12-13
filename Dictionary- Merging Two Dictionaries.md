@@ -17,6 +17,7 @@ def merge(): return {**dict1, **dict2}
 
 print(merge())
 ## Output
+<img width="387" height="211" alt="17" src="https://github.com/user-attachments/assets/eb49d8d4-3447-440d-919f-3d067b512c12" />
 
 ## Result
 The program successfully merges two dictionaries. The second dictionary overwrites the value of a duplicate key.
