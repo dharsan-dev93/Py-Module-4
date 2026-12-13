@@ -10,25 +10,10 @@ To handle an IndexError when trying to access an element outside the available r
 4. Display a custom message.
 
 ## 🧾 Program
+list1 = [10, 20, 30]
 
-~~~python
-list1 = [10, 20, 30, 40, 50]
-
-try:
-    print("Element:", list1[5])
-except IndexError:
-    print("You're out of list range")
-~~~
-
-![Python program screenshot](images/handle_index_error_program.png)
-
+try: print(list1[5]) except IndexError: print("You're out of list range")
 ## Output
-
-~~~text
-You're out of list range
-~~~
-
-![Program output screenshot](images/handle_index_error_output.png)
 
 ## Result
 The program successfully handles the IndexError and displays a custom message instead of stopping with an error.
