@@ -16,6 +16,7 @@ with open("story.txt", "r") as f: count = 0 for line in f: if not line.startswit
 
 print(count)
 ## Output
+<img width="1322" height="650" alt="20" src="https://github.com/user-attachments/assets/1dc53045-d293-4758-b4ef-e6b8b3413c1b" />
 
 ## Result
 The program successfully counts the lines in the file that do not start with the letter T.
