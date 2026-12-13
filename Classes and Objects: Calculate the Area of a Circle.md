@@ -17,6 +17,7 @@ class cse: def mech(self, r): area = math.pi * (r ** 2) print(area)
 
 r = float(input()) obj = cse() obj.mech(r)
 ## Output
+<img width="412" height="307" alt="16" src="https://github.com/user-attachments/assets/9941d723-78e2-4e50-b20c-772ff7c1fc42" />
 
 ## Result
 The program successfully calculates the area of a circle using a class and object.
