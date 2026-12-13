@@ -14,6 +14,7 @@ list1 = [10, 20, 30]
 
 try: print(list1[5]) except IndexError: print("You're out of list range")
 ## Output
+<img width="538" height="187" alt="19" src="https://github.com/user-attachments/assets/59789328-01a9-4b79-aab6-e808ef4c0fbe" />
 
 ## Result
 The program successfully handles the IndexError and displays a custom message instead of stopping with an error.
