@@ -11,27 +11,12 @@ To merge two dictionaries using the dictionary unpacking operator **.
 
 ## 🧾 Program
 
-~~~python
-def merge(dict1, dict2):
-    merged_dict = {**dict1, **dict2}
-    return merged_dict
+dict1 = {"a": 1, "b": 2} dict2 = {"b": 3, "c": 4}
 
-dict1 = {"a": 10, "b": 20, "c": 30}
-dict2 = {"c": 40, "d": 50}
+def merge(): return {**dict1, **dict2}
 
-result = merge(dict1, dict2)
-print("Merged dictionary:", result)
-~~~
-
-![Python program screenshot](images/merge_dictionaries_program.png)
-
+print(merge())
 ## Output
-
-~~~text
-Merged dictionary: {'a': 10, 'b': 20, 'c': 40, 'd': 50}
-~~~
-
-![Program output screenshot](images/merge_dictionaries_output.png)
 
 ## Result
 The program successfully merges two dictionaries. The second dictionary overwrites the value of a duplicate key.
