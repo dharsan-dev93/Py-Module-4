@@ -11,29 +11,12 @@ To calculate the area of a circle using a class named cse and a method named mec
 
 ## 🧾 Program
 
-~~~python
 import math
 
-class cse:
-    def mech(self, radius):
-        area = math.pi * radius ** 2
-        print("Area of the circle:", round(area, 2))
+class cse: def mech(self, r): area = math.pi * (r ** 2) print(area)
 
-radius = float(input("Enter the radius: "))
-obj = cse()
-obj.mech(radius)
-~~~
-
-![Python program screenshot](images/area_of_circle_program.png)
-
+r = float(input()) obj = cse() obj.mech(r)
 ## Output
-
-~~~text
-Enter the radius: 5
-Area of the circle: 78.54
-~~~
-
-![Program output screenshot](images/area_of_circle_output.png)
 
 ## Result
 The program successfully calculates the area of a circle using a class and object.
