@@ -11,28 +11,12 @@ To sort a dictionary alphabetically by its keys and in ascending order by its va
 
 ## 🧪 Program
 
-~~~python
-dictionary = {"banana": 3, "apple": 5, "cherry": 1, "dates": 4}
+d = {"c": 3, "a": 1, "b": 2}
 
-sorted_by_keys = dict(sorted(dictionary.items()))
-sorted_by_values = dict(sorted(dictionary.items(), key=lambda item: item[1]))
+sorted_by_keys = dict(sorted(d.items())) sorted_by_values = dict(sorted(d.items(), key=lambda item: item[1]))
 
-print("Original dictionary:", dictionary)
-print("Sorted by keys:", sorted_by_keys)
-print("Sorted by values:", sorted_by_values)
-~~~
-
-![Python program screenshot](images/sort_dictionary_program.png)
-
+print(d) print(sorted_by_keys) print(sorted_by_values)
 ## Sample Output
-
-~~~text
-Original dictionary: {'banana': 3, 'apple': 5, 'cherry': 1, 'dates': 4}
-Sorted by keys: {'apple': 5, 'banana': 3, 'cherry': 1, 'dates': 4}
-Sorted by values: {'cherry': 1, 'banana': 3, 'dates': 4, 'apple': 5}
-~~~
-
-![Program output screenshot](images/sort_dictionary_output.png)
 
 ## Result
 The program successfully sorts the dictionary alphabetically by keys and in ascending order by values.
