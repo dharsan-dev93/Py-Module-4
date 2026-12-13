@@ -17,6 +17,7 @@ sorted_by_keys = dict(sorted(d.items())) sorted_by_values = dict(sorted(d.items(
 
 print(d) print(sorted_by_keys) print(sorted_by_values)
 ## Sample Output
+<img width="783" height="287" alt="18" src="https://github.com/user-attachments/assets/3753d4cd-7101-43b4-baa2-fc7c58c953e8" />
 
 ## Result
 The program successfully sorts the dictionary alphabetically by keys and in ascending order by values.
